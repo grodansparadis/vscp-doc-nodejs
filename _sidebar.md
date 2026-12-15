@@ -1,7 +1,5 @@
 * Introduction
- * [Start](start.md)
- * [Introduction](introduction.md)
-
+ * [Start](README.md)
 
 
 * Appendix

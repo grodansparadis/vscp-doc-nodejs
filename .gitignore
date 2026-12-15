@@ -14,3 +14,6 @@ _book
 *.epub
 *.mobi
 *.pdf
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/vscp-doc-nodejs.pdf

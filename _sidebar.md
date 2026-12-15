@@ -11,3 +11,5 @@
 
 * Other documentation
  *  [Documentation Site](https://docs.vscp.org)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscp-doc-nodejs/releases/download/docs-latest/vscp-doc-nodejs.pdf)
